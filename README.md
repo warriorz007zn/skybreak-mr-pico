@@ -2,7 +2,18 @@
 
 在 PICO Space Pro 上坐姿游玩的立体纵版射击游戏。战场竖立在正前方约 1.2 米处，双眼从不同角度观察海岸、编队和弹幕。驾驶 F-16 穿过港区，击破 TU-160「白天鹅」的掠空、裂翼和机甲三种形态。
 
-本参赛版包含完整第一关，从机库出击到结算和模型展示。使用 Godot 4.6.3 与 OpenXR，在独占沉浸空间中运行。
+本参赛版包含完整第一关，从机库出击到结算和模型展示。
+
+## 技术栈
+
+《破空 MR》采用 **Godot 4.6.3 + OpenXR** 开发，战斗逻辑、双目相机控制和手势交互主要用 **GDScript** 编写。
+
+| 模块 | 技术与实现 |
+| --- | --- |
+| 运行平台 | **PICO Space Pro**，Android ARM64。游戏独占沉浸式空间，[启动时将战场定位在玩家正前方](sky-break-godot/mr/space.gd)，坐姿平视即可游玩。 |
+| XR 接入 | 通过 **OpenXR** 获取头显姿态和手部关节位置。Android 构建使用 [Godot OpenXR Vendors 5.2.1](tools/mr/build_apk.py)，并在[导出配置](sky-break-godot/export_presets.cfg)中启用 PICO 插件。 |
+| 双目渲染 | 使用 Godot 兼容性渲染器（**OpenGL ES 3**）。[左右眼相机](sky-break-godot/mr/stereo_stage.gd)从不同角度渲染同一个三维战场，弹幕和主角机的命中判定点按各自视角投影。 |
+| 裸手操控 | 通过拇指与食指的指尖距离[识别捏合](sky-break-godot/mr/hand_pointer.gd)。默认模式下，捏合后用手的相对位移控制飞机，松开即停。 |
 
 ## 试玩
 
