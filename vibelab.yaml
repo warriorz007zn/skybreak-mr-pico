@@ -1,0 +1,43 @@
+app:
+  id: "7720552072935997475"
+  name: 破空 MR
+  slogan: 捏合指尖，驾驶 F-16 穿过眼前的立体弹幕
+  description: |-
+    【PICO Space Program 参赛作品】戴上 PICO Space Pro，驾驶 F-16 从机库出击，沿破晓时分的海岸线突入港区。敌机贴着跑道迎面而来。飞过港口吊机，海面上还有一场硬仗。迎战 TU-160「白天鹅」，看它从掠空到裂翼，再变成机甲，在不断变化的弹幕中抓住反击时机。
+
+    《破空 MR》把纵版射击的微缩战场竖在你正前方约 1.2 米处。坐着平视就能看到海岸、战机与弹幕之间的纵深。你可以用经典俯视观察编队，也可以切换到低空越肩视角，贴着海面飞行。
+
+    开启手部追踪，对准「开始游戏」捏合确认。飞机自动开火，捏合拇指和食指，移动手就能操纵飞机。松开即停，把手移回舒适的位置再捏合。设置中还可选择随手飞行、虚拟摇杆和双速精飞。
+
+    参赛版包含完整第一关「破晓海岸」。想先熟悉路线，可选「CPU 演示」观看高级飞行演示。图片采自 0.3.2 的 Godot 桌面运行画面，双目立体效果请在头显中体验。
+
+    [下载 0.3.2 参赛版 APK](https://github.com/warriorz007zn/skybreak-mr-pico/releases/download/v0.3.2/SkyBreak-MR-0.3.2-arm64.apk)
+  tags:
+    - vibelab_server_vibe_app_tag_action_shooter
+  category: game
+  icon: assets/icon.jpg
+  landscape: assets/landscape.png
+  detail_images:
+    - assets/detail-1.png
+    - assets/detail-2.png
+    - assets/detail-3.png
+    - assets/detail-4.png
+    - assets/detail-5.png
+  videos: []
+version:
+  name: 0.3.2
+  notes: |-
+    - 改进菜单手势点按。指尖靠拢时短暂锁定已瞄准的按钮，减少捏合时光标偏移造成的误触。
+    - 已按住按钮时，短暂的指尖遮挡不再立即取消操作，仍需识别到双指松开才确认点击。
+    - 保留原有飞行拖动逻辑，松手即停。可在设置中切换四种操控方式，调整灵敏度与立体深度。
+build:
+  repo_url: https://github.com/warriorz007zn/skybreak-mr-pico
+  repo_visibility: public
+  tech_stack: godot
+  ai_tool: Codex CLI
+  ai_model: GPT-6.3 Astra
+  features:
+    - hand_tracking
+    - mixed_reality
+    - controller_support
+  teammates: []

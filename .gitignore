@@ -20,3 +20,8 @@ local.properties
 __pycache__/
 *.pyc
 .DS_Store
+
+# Local PICO settings, Vibe Lab state and upload media
+/.pico-env.json
+.vibelab/
+/assets/
