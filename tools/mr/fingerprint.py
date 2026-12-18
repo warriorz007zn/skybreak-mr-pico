@@ -9,7 +9,7 @@ from build_apk import DATA_DIRS, PROJECT, VENDORS_SHA256, digest
 
 OUTPUT = PROJECT / "build_fingerprint.json"
 ENGINE = "4.6.3.stable.official.7d41c59c4"
-VERSION = "0.3.1"
+VERSION = "0.3.2"
 BUILD = f"skybreak-mr-pico-{VERSION}"
 ROOT_FILES = {"project.godot", "export_presets.cfg", "boss_geometry_data.json",
               "audio_cue_defaults.json", "assets/FONT-LICENSE.txt"}

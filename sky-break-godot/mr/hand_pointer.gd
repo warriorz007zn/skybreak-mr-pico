@@ -18,6 +18,11 @@ const TURN_ON := 0.023  # Fingertip separation in metres.
 const TURN_OFF := 0.037
 const OPEN_TIME := 0.050
 const CLOSE_TIME := 0.016
+# Menu taps only. Never extend a flight drag or infer a press/release.
+const AIM_GAP := 0.045  # Stabilise aim before contact, without changing TURN_ON.
+const AIM_HOLD := 0.18
+const TAP_TRAVEL := 0.020  # Metres in the plane of the panel.
+const TIP_GRACE := 0.050
 const DRAG_PX_PER_METRE := 2600.0
 const REQUIRED := XRHandTracker.HAND_JOINT_FLAG_POSITION_VALID | XRHandTracker.HAND_JOINT_FLAG_POSITION_TRACKED
 const INDEX_BASE := XRHandTracker.HAND_JOINT_INDEX_FINGER_PHALANX_PROXIMAL
@@ -30,6 +35,7 @@ class Sample:
 	var knuckle: Vector3
 	var gap: float
 	var grip: Vector3
+	var tips_tracked := true
 
 	func _init(point: Vector3, separation: float, contact := Vector3.INF) -> void:
 		knuckle = point
@@ -56,6 +62,9 @@ var _side := 0  # 1 right, -1 left. The other hand cannot steal an active drag.
 var _cursor := VIEW * 0.5
 var _open_time := 0.0
 var _close_time := 0.0
+var _closing := 0.0
+var _button_held := false
+var _missing_tips := 0.0
 var _down := false
 var _resume_hover := false
 var _last := Vector3.ZERO
@@ -86,9 +95,11 @@ func tick(delta: float, panel: Node3D, panel_size: Vector2, head: Node3D,
 		or game.gameplay_view.transitioning or game.visual_controls.open or game.time_controls.expanded)
 	var scheme: int = mode if flying else Mode.PINCH
 	var gain: int = sensitivity if flying else 1
-	var follow := scheme in [Mode.FOLLOW, Mode.PRECISION]
-	var result := advance(delta, _sample(&"/user/hand_tracker/right", follow),
-		_sample(&"/user/hand_tracker/left", follow), eye, axes, span, scheme, gain, game)
+	var allow_partial := scheme in [Mode.FOLLOW, Mode.PRECISION] and not _down
+	if scheme == Mode.PINCH:
+		allow_partial = _button_held or (not _down and _open_time >= OPEN_TIME)
+	var result := advance(delta, _sample(&"/user/hand_tracker/right", allow_partial),
+		_sample(&"/user/hand_tracker/left", allow_partial), eye, axes, span, scheme, gain, game)
 	if _mode == Mode.STICK and _placed:
 		if not is_instance_valid(_stick):
 			_stick = Stick.new()
@@ -100,7 +111,7 @@ func tick(delta: float, panel: Node3D, panel_size: Vector2, head: Node3D,
 	return result
 
 
-func _sample(path: StringName, follow := false) -> Sample:
+func _sample(path: StringName, allow_partial := false) -> Sample:
 	var hand := XRServer.get_tracker(path) as XRHandTracker
 	if hand == null or not hand.has_tracking_data:
 		return null
@@ -112,9 +123,12 @@ func _sample(path: StringName, follow := false) -> Sample:
 	var point := hand.get_hand_joint_transform(INDEX_BASE).origin
 	for joint in [INDEX, THUMB]:
 		if (hand.get_hand_joint_flags(joint) & REQUIRED) != REQUIRED:
-			# A partial hand may steer, but can never synthesize a pinch.
-			if follow and not _down:
-				return Sample.new(point, (TURN_OFF + TURN_ON) * 0.5)
+			# A visible knuckle can maintain a button capture briefly. Only
+			# two tracked tips can start a pinch or confirm its release.
+			if allow_partial:
+				var partial := Sample.new(point, (TURN_OFF + TURN_ON) * 0.5)
+				partial.tips_tracked = false
+				return partial
 			return null
 	var index := hand.get_hand_joint_transform(INDEX).origin
 	var thumb := hand.get_hand_joint_transform(THUMB).origin
@@ -147,7 +161,7 @@ func advance(delta: float, right: Sample, left: Sample, eye := Vector3.ZERO,
 		_stick_frame = Transform3D(axes, eye)
 		_placed = true
 	var was_pinched := _down
-	var point := _pointer(delta, right, left, eye, axes, span)
+	var point := _pointer(delta, right, left, eye, axes, span, game)
 	if mode == Mode.PINCH or not point.tracked:
 		return point
 
@@ -244,7 +258,15 @@ func _end_steering() -> void:
 	_settle = 0.0
 
 
-func _pointer(delta: float, right: Sample, left: Sample, eye: Vector3, axes: Basis, span: Vector2) -> Dictionary:
+func _over_button(game) -> bool:
+	if game == null or _mode != Mode.PINCH or game.restart_confirmation:
+		return false
+	if game.menu_ui.active(game):
+		return not game.menu_ui.action_at(game, _cursor).is_empty()
+	return game.result_ui.owns_surface(game) and not game.result_ui.action_at(game, _cursor).is_empty()
+
+
+func _pointer(delta: float, right: Sample, left: Sample, eye: Vector3, axes: Basis, span: Vector2, game) -> Dictionary:
 	if delta <= 0.0 or delta > 0.15 or not is_finite(delta):
 		return _lose_hand()
 	# Let the hand reaching the lever take ownership over an idle second hand.
@@ -271,15 +293,41 @@ func _pointer(delta: float, right: Sample, left: Sample, eye: Vector3, axes: Bas
 	# Reject implausible steps from tracking resets rather than steering across the room.
 	if not fresh and hand.knuckle.distance_to(_last) > 0.07 + 4.0 * delta:
 		return _lose_hand()
+	# The first sample of a fast pinch can already be occluded. Keep an
+	# armed hover only on the same hand and only over a menu button.
+	if not hand.tips_tracked and _mode == Mode.PINCH and not _button_held:
+		if fresh or not _over_button(game):
+			return _lose_hand()
+		_button_held = true
+		_grab_point = _last
+		_grab_axes = axes
 	_last = hand.knuckle
+
+	if _button_held:
+		# Cancel a swipe even if the last movement and release share one
+		# frame. As in flight, depth motion does not move the pointer.
+		var drift := _grab_axes.transposed() * (hand.knuckle - _grab_point)
+		if Vector2(drift.x, drift.y).length() > TAP_TRAVEL:
+			if _down or not hand.tips_tracked or hand.gap <= TURN_ON:
+				return _lose_hand()
+			_button_held = false
+		elif not hand.tips_tracked:
+			_missing_tips += delta
+			_close_time = 0.0
+			return _state() if _missing_tips <= TIP_GRACE else _lose_hand()
+	_missing_tips = 0.0
 
 	if _down:
 		if hand.gap >= TURN_OFF:
 			_down = false
+			_button_held = false
+			_closing = 0.0
 			_resume_hover = true
 			_open_time = 0.0
 			_close_time = 0.0
 			# No motion on release, even if the filtered cursor was still catching up.
+			return _state()
+		if _button_held:
 			return _state()
 		# Freeze the basis on press. Turning the head or moving the panel must
 		# not move the aircraft. Hand motion in depth does not steer it either.
@@ -292,15 +340,32 @@ func _pointer(delta: float, right: Sample, left: Sample, eye: Vector3, axes: Bas
 		# Require a deliberate open hand on initial acquisition, after every
 		# interruption and after release. A hand returning closed cannot click.
 		_open_time = _open_time + minf(delta, 0.025) if hand.gap >= TURN_OFF else 0.0
+	# Keep the last visible aim while the fingertips come together. A
+	# relaxed, half-open hand must still be able to move across the menu.
+	if _mode == Mode.PINCH and hand.gap < AIM_GAP:
+		if _closing == 0.0 and _open_time >= OPEN_TIME:
+			_button_held = _over_button(game)
+			if _button_held:
+				_grab_point = hand.knuckle
+				_grab_axes = axes
+		_closing += delta
+		if _closing > AIM_HOLD:
+			_button_held = false
+	else:
+		_closing = 0.0
+		_button_held = false
 	if _open_time >= OPEN_TIME and hand.gap <= TURN_ON:
 		_close_time += minf(delta, 0.011)
 		if _close_time >= CLOSE_TIME:
 			_down = true
+			_button_held = _over_button(game)
 			_grab_point = hand.knuckle
 			_grab_cursor = _cursor
 			_grab_axes = axes
 		return _state()
 	_close_time = 0.0
+	if _button_held:
+		return _state()
 	var p := axes.transposed() * (hand.knuckle - eye)
 	# Controls are centred at chest height, on the side of the active hand.
 	var hover := (Vector2(p.x - _side * 0.11, -p.y - 0.20) / span + Vector2.ONE * 0.5) * VIEW
@@ -334,6 +399,9 @@ func _lose_hand() -> Dictionary:
 	_ui_hold = false
 	_near_stick = false
 	_side = 0
+	_button_held = false
+	_closing = 0.0
+	_missing_tips = 0.0
 	_resume_hover = false
 	_down = false
 	_open_time = 0.0
