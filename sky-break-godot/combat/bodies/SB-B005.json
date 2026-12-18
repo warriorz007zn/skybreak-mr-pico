@@ -1,0 +1,15 @@
+{
+  "id": "SB-B005",
+  "name_zh": "绯针弹",
+  "production_type": -1,
+  "shape": "rice_needle",
+  "speed": 7.3,
+  "radius": 0.085,
+  "default_motion": "straight",
+  "curve_rad_s": 0,
+  "acceleration": 0,
+  "max_speed": 8.0,
+  "min_speed": 4.0,
+  "color": "#ff6284",
+  "ttl_seconds": 8.0
+}

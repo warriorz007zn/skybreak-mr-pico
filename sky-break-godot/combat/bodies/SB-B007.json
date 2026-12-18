@@ -1,0 +1,15 @@
+{
+  "id": "SB-B007",
+  "name_zh": "桃核短柱",
+  "production_type": -1,
+  "shape": "capsule_slug",
+  "speed": 6.4,
+  "radius": 0.12,
+  "default_motion": "straight",
+  "curve_rad_s": 0,
+  "acceleration": 0,
+  "max_speed": 8.0,
+  "min_speed": 4.0,
+  "color": "#ff739b",
+  "ttl_seconds": 8.0
+}

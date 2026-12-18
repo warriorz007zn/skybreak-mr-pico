@@ -1,0 +1,18 @@
+{
+  "id": "SB-P001",
+  "kind": "single",
+  "active_fields": [
+    "direction_deg",
+    "rounds",
+    "aim_mode"
+  ],
+  "defaults": {
+    "pattern_id": "SB-P001",
+    "count": 1,
+    "spread_deg": 0.0,
+    "direction_deg": 0.0,
+    "rotation_deg": 0.0,
+    "rounds": 8,
+    "aim_mode": "fixed"
+  }
+}

@@ -1,0 +1,319 @@
+{
+  "cues": {
+    "shot1": {
+      "sourcePath": "audio/user_r27/hero-shoot1.wav",
+      "pitch": 1,
+      "gainDb": -13,
+      "enabled": true,
+      "group": "shot",
+      "priority": 1,
+      "minInterval": 0
+    },
+    "shot2": {
+      "sourcePath": "audio/user_r27/hero-shoot1.wav",
+      "pitch": 1,
+      "gainDb": -13,
+      "enabled": true,
+      "group": "shot",
+      "priority": 1,
+      "minInterval": 0
+    },
+    "shot3": {
+      "sourcePath": "audio/user_r27/hero-shoot1.wav",
+      "pitch": 1,
+      "gainDb": -13,
+      "enabled": true,
+      "group": "shot",
+      "priority": 1,
+      "minInterval": 0
+    },
+    "hit": {
+      "sourcePath": "audio/user_v28/hit.wav",
+      "pitch": null,
+      "gainDb": null,
+      "enabled": true,
+      "group": "other",
+      "priority": 2,
+      "minInterval": 0.1
+    },
+    "explosion": {
+      "sourcePath": "audio/user_v28/explosion.wav",
+      "pitch": 1.5,
+      "gainDb": -12,
+      "enabled": true,
+      "group": "explosion",
+      "priority": 2,
+      "minInterval": 0.09
+    },
+    "big_explosion": {
+      "sourcePath": "audio/user_v28/explosion.wav",
+      "pitch": 0.5,
+      "gainDb": -7,
+      "enabled": true,
+      "group": "critical",
+      "priority": 4,
+      "minInterval": 0
+    },
+    "powerup": {
+      "sourcePath": "audio/user_v33/powerup.wav",
+      "pitch": 1,
+      "gainDb": -5,
+      "enabled": true,
+      "group": "other",
+      "priority": 3,
+      "minInterval": 0
+    },
+    "warning": {
+      "sourcePath": "audio/warning.wav",
+      "pitch": null,
+      "gainDb": null,
+      "enabled": false,
+      "group": "other",
+      "priority": 3,
+      "minInterval": 0
+    },
+    "death": {
+      "sourcePath": "audio/user_v28/explosion.wav",
+      "pitch": 0.8,
+      "gainDb": -7,
+      "enabled": true,
+      "group": "critical",
+      "priority": 4,
+      "minInterval": 0
+    },
+    "victory": {
+      "sourcePath": "audio/victory.wav",
+      "pitch": null,
+      "gainDb": null,
+      "enabled": false,
+      "group": "other",
+      "priority": 1,
+      "minInterval": 0
+    },
+    "graze": {
+      "sourcePath": "audio/user_v28/graze.wav",
+      "pitch": null,
+      "gainDb": null,
+      "enabled": true,
+      "group": "other",
+      "priority": 1,
+      "minInterval": 0.18
+    },
+    "score_burst": {
+      "sourcePath": "audio/score_burst.wav",
+      "pitch": null,
+      "gainDb": null,
+      "enabled": false,
+      "group": "other",
+      "priority": 1,
+      "minInterval": 0
+    },
+    "score_collect": {
+      "sourcePath": "audio/powerup.wav",
+      "pitch": 1,
+      "gainDb": -14,
+      "enabled": true,
+      "group": "pickup",
+      "priority": 2,
+      "minInterval": 0.03
+    },
+    "slow": {
+      "sourcePath": "audio/user_v28/slow.wav",
+      "pitch": 1.5,
+      "gainDb": 0,
+      "enabled": true,
+      "group": "other",
+      "priority": 3,
+      "minInterval": 0.75
+    },
+    "boss_alert": {
+      "sourcePath": "audio/user_v28/alert.wav",
+      "pitch": null,
+      "gainDb": null,
+      "enabled": true,
+      "group": "critical",
+      "priority": 4,
+      "minInterval": 4.1
+    },
+    "explosion_medium": {
+      "sourcePath": "audio/user_v28/explosion.wav",
+      "pitch": 1,
+      "gainDb": -12,
+      "enabled": true,
+      "group": "explosion",
+      "priority": 2,
+      "minInterval": 0.09
+    },
+    "boss_explosion_high": {
+      "sourcePath": "audio/user_v28/explosion.wav",
+      "pitch": 1.5,
+      "gainDb": -10,
+      "enabled": true,
+      "group": "critical",
+      "priority": 4,
+      "minInterval": 0
+    },
+    "launch": {
+      "sourcePath": "audio/user_v33/launch.wav",
+      "pitch": 1,
+      "gainDb": -8,
+      "enabled": true,
+      "group": "critical",
+      "priority": 4,
+      "minInterval": 0
+    },
+    "core_reject": {
+      "sourcePath": "audio/core_feedback/core_reject.wav",
+      "pitch": 1.0,
+      "gainDb": -13,
+      "enabled": true,
+      "group": "other",
+      "priority": 3,
+      "minInterval": 0.1
+    },
+    "core_pierce": {
+      "sourcePath": "audio/core_feedback/core_pierce.wav",
+      "pitch": 1.0,
+      "gainDb": -10,
+      "enabled": true,
+      "group": "other",
+      "priority": 5,
+      "minInterval": 0.12
+    },
+    "core_break": {
+      "sourcePath": "audio/core_feedback/core_break.wav",
+      "pitch": 1.0,
+      "gainDb": -7,
+      "enabled": true,
+      "group": "critical",
+      "priority": 6,
+      "minInterval": 0.35
+    },
+    "enemy_explosion_small": {
+      "sourcePath": "audio/user_r19/explosion-small.wav",
+      "pitch": 1,
+      "gainDb": -14,
+      "enabled": true,
+      "group": "explosion",
+      "priority": 2,
+      "minInterval": 0.045
+    },
+    "enemy_explosion_ground": {
+      "sourcePath": "audio/user_r19/explosion-sharp.wav",
+      "pitch": 1,
+      "gainDb": -14,
+      "enabled": true,
+      "group": "explosion",
+      "priority": 2,
+      "minInterval": 0.07
+    },
+    "enemy_explosion_air": {
+      "sourcePath": "audio/user_r19/explosion-loud.wav",
+      "pitch": 1,
+      "gainDb": -15,
+      "enabled": true,
+      "group": "explosion",
+      "priority": 2,
+      "minInterval": 0.07
+    },
+    "boss_final_explosion": {
+      "sourcePath": "audio/user_r19/explosion-long.wav",
+      "pitch": 1,
+      "gainDb": -9,
+      "enabled": true,
+      "group": "critical",
+      "priority": 7,
+      "minInterval": 0
+    },
+    "boss_laser_charge": {
+      "sourcePath": "audio/user_r19/laser-charge.wav",
+      "pitch": 1,
+      "gainDb": -16,
+      "enabled": true,
+      "group": "other",
+      "priority": 3,
+      "minInterval": 0
+    },
+    "boss_laser_fire": {
+      "sourcePath": "audio/user_r19/laser-shoot.wav",
+      "pitch": 1,
+      "gainDb": -15,
+      "enabled": true,
+      "group": "other",
+      "priority": 3,
+      "minInterval": 0
+    },
+    "boss_transform_unlock": {
+      "sourcePath": "audio/generated_r20/boss_transform_unlock.wav",
+      "pitch": 1,
+      "gainDb": -13,
+      "enabled": true,
+      "group": "other",
+      "priority": 4,
+      "minInterval": 0
+    },
+    "boss_transform_servo": {
+      "sourcePath": "audio/generated_r20/boss_transform_servo.wav",
+      "pitch": 1,
+      "gainDb": -16,
+      "enabled": true,
+      "group": "other",
+      "priority": 4,
+      "minInterval": 0
+    },
+    "boss_transform_lock": {
+      "sourcePath": "audio/generated_r20/boss_transform_lock.wav",
+      "pitch": 1,
+      "gainDb": -12,
+      "enabled": true,
+      "group": "other",
+      "priority": 4,
+      "minInterval": 0
+    },
+    "hero_shoot1": {
+      "sourcePath": "audio/user_r27/hero-shoot1.wav",
+      "pitch": 1,
+      "gainDb": -10,
+      "enabled": true,
+      "group": "shot",
+      "priority": 1,
+      "minInterval": 0
+    },
+    "hero_shoot2": {
+      "sourcePath": "audio/user_r27/hero-shoot2.wav",
+      "pitch": 1,
+      "gainDb": -23,
+      "enabled": true,
+      "group": "shot",
+      "priority": 1,
+      "minInterval": 0
+    },
+    "hero_shoot3": {
+      "sourcePath": "audio/user_r27/hero-shoot3.wav",
+      "pitch": 1,
+      "gainDb": -12,
+      "enabled": true,
+      "group": "shot",
+      "priority": 1,
+      "minInterval": 0
+    },
+    "boss_alert2": {
+      "sourcePath": "audio/user_r27/alert2.wav",
+      "pitch": 1,
+      "gainDb": -15,
+      "enabled": true,
+      "group": "critical",
+      "priority": 4,
+      "minInterval": 4.1
+    },
+    "boss_alert3": {
+      "sourcePath": "audio/user_r27/alert3.wav",
+      "pitch": 1,
+      "gainDb": -6,
+      "enabled": true,
+      "group": "critical",
+      "priority": 4,
+      "minInterval": 4.1
+    }
+  }
+}

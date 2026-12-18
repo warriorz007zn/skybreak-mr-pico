@@ -1,0 +1,15 @@
+{
+  "id": "SB-B009",
+  "name_zh": "绯翼箭",
+  "production_type": -1,
+  "shape": "arrow_kite",
+  "speed": 4.6,
+  "radius": 0.105,
+  "default_motion": "accelerate",
+  "curve_rad_s": 0,
+  "acceleration": 0.8,
+  "max_speed": 7.8,
+  "min_speed": 4.0,
+  "color": "#f66ca8",
+  "ttl_seconds": 8.0
+}

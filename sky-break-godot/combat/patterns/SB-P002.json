@@ -1,0 +1,20 @@
+{
+  "id": "SB-P002",
+  "kind": "fan",
+  "active_fields": [
+    "count",
+    "spread_deg",
+    "direction_deg",
+    "rounds",
+    "aim_mode"
+  ],
+  "defaults": {
+    "pattern_id": "SB-P002",
+    "count": 7,
+    "spread_deg": 72.0,
+    "direction_deg": 0.0,
+    "rotation_deg": 0.0,
+    "rounds": 6,
+    "aim_mode": "fixed"
+  }
+}

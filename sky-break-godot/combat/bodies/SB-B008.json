@@ -1,0 +1,15 @@
+{
+  "id": "SB-B008",
+  "name_zh": "六棱晶核",
+  "production_type": -1,
+  "shape": "hex_core",
+  "speed": 4.8,
+  "radius": 0.14,
+  "default_motion": "straight",
+  "curve_rad_s": 0,
+  "acceleration": 0,
+  "max_speed": 8.0,
+  "min_speed": 4.0,
+  "color": "#bc83f4",
+  "ttl_seconds": 8.0
+}

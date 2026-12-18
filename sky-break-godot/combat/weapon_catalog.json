@@ -1,0 +1,42 @@
+{
+  "weapons": [
+    {
+      "id": "SB-W001",
+      "name_zh": "既有竖向预警激光",
+      "kind": "vertical_snapshot_laser",
+      "defaults": {
+        "width": 0.44,
+        "warning": 1.05,
+        "active": 0.7,
+        "z_to": 24.0,
+        "count": 1
+      },
+      "limits": {
+        "width": [
+          0.16,
+          0.65
+        ],
+        "warning": [
+          1.05,
+          3.0
+        ],
+        "active": [
+          0.25,
+          3.0
+        ],
+        "x": [
+          -5.1,
+          5.1
+        ],
+        "count": [
+          1,
+          17
+        ]
+      },
+      "campaign_safety": {
+        "warning_minimum": 1.5,
+        "recovery_seconds": 0.55
+      }
+    }
+  ]
+}

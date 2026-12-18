@@ -1,0 +1,15 @@
+{
+  "id": "SB-B004",
+  "name_zh": "蔷薇环纹弹",
+  "production_type": 3,
+  "shape": "production_cross_arc",
+  "speed": 5.5,
+  "radius": 0.1,
+  "default_motion": "straight",
+  "curve_rad_s": 0,
+  "acceleration": 0,
+  "max_speed": 8.0,
+  "min_speed": 4.0,
+  "color": "#ff7898",
+  "ttl_seconds": 8.0
+}

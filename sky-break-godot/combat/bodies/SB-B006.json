@@ -1,0 +1,15 @@
+{
+  "id": "SB-B006",
+  "name_zh": "重瓣珠",
+  "production_type": -1,
+  "shape": "heavy_orb",
+  "speed": 5.8,
+  "radius": 0.16,
+  "default_motion": "decelerate",
+  "curve_rad_s": 0,
+  "acceleration": -0.7,
+  "max_speed": 8.0,
+  "min_speed": 4.0,
+  "color": "#e95096",
+  "ttl_seconds": 8.0
+}

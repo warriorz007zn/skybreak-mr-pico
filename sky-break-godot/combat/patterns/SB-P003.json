@@ -1,0 +1,19 @@
+{
+  "id": "SB-P003",
+  "kind": "ring",
+  "active_fields": [
+    "count",
+    "direction_deg",
+    "rounds",
+    "aim_mode"
+  ],
+  "defaults": {
+    "pattern_id": "SB-P003",
+    "count": 16,
+    "spread_deg": 0.0,
+    "direction_deg": 0.0,
+    "rotation_deg": 0.0,
+    "rounds": 5,
+    "aim_mode": "fixed"
+  }
+}

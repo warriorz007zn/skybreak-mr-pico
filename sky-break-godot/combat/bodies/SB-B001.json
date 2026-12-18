@@ -1,0 +1,15 @@
+{
+  "id": "SB-B001",
+  "name_zh": "赤红圆弹",
+  "production_type": 0,
+  "shape": "production_circle",
+  "speed": 5.5,
+  "radius": 0.1,
+  "default_motion": "straight",
+  "curve_rad_s": 0,
+  "acceleration": 0,
+  "max_speed": 8.0,
+  "min_speed": 4.0,
+  "color": "#ff526a",
+  "ttl_seconds": 8.0
+}

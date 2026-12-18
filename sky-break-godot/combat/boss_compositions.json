@@ -1,0 +1,1038 @@
+{
+  "bosses": [
+    {
+      "id": "SB-K001",
+      "stage_index": 0,
+      "name": "棱镜机甲 / PRISM",
+      "identity": "prism",
+      "phases": [
+        {
+          "id": "SB-BC11",
+          "phase_index": 0,
+          "name": "针扇疏环 / NEEDLE ORBIT",
+          "identity": "快速针扇主导，赤红与蔷薇完整疏环错开作低频重拍；完整圆环不删弹、不预留固定走廊。",
+          "phrases": [
+            {
+              "id": "SB-BC11-A1",
+              "action": "NEEDLE ORBIT / OPEN",
+              "count": 10,
+              "interval": 0.34,
+              "cue": 0.96,
+              "rest": 1.12,
+              "layers": [
+                {
+                  "id": "red_orbit",
+                  "pattern_id": "SB-P003",
+                  "body_id": "SB-B001",
+                  "muzzle": 0,
+                  "every": 6,
+                  "offset": 0,
+                  "parameters": {
+                    "count": 16,
+                    "direction_deg": 0,
+                    "aim_mode": "fixed"
+                  },
+                  "speed_role": "slow"
+                },
+                {
+                  "id": "needle_fan",
+                  "pattern_id": "SB-P002",
+                  "body_id": "SB-B005",
+                  "muzzle": 0,
+                  "every": 2,
+                  "offset": 1,
+                  "parameters": {
+                    "count": 13,
+                    "spread_deg": 106,
+                    "direction_deg": 0,
+                    "aim_mode": "fixed"
+                  },
+                  "speed_role": "baseline"
+                },
+                {
+                  "id": "rose_echo",
+                  "pattern_id": "SB-P003",
+                  "body_id": "SB-B004",
+                  "muzzle": 0,
+                  "every": 6,
+                  "offset": 3,
+                  "parameters": {
+                    "count": 12,
+                    "direction_deg": 10,
+                    "aim_mode": "fixed"
+                  },
+                  "speed_role": "slow"
+                },
+                {
+                  "id": "snapshot_counterpoint",
+                  "pattern_id": "SB-P001",
+                  "body_id": "SB-B003",
+                  "muzzle": 0,
+                  "every": 5,
+                  "offset": 2,
+                  "parameters": {
+                    "aim_mode": "snapshot"
+                  },
+                  "speed_role": "baseline"
+                },
+                {
+                  "id": "hp_theme_answer",
+                  "pattern_id": "SB-P003",
+                  "body_id": "SB-B001",
+                  "muzzle": 0,
+                  "every": 5,
+                  "offset": 3,
+                  "parameters": {
+                    "count": 7,
+                    "direction_deg": 17.0,
+                    "aim_mode": "fixed"
+                  },
+                  "minimum_tier": 1,
+                  "speed_role": "slow"
+                },
+                {
+                  "id": "hp_snapshot_return",
+                  "minimum_tier": 2,
+                  "pattern_id": "SB-P002",
+                  "body_id": "SB-B003",
+                  "muzzle": 1,
+                  "every": 7,
+                  "offset": 4,
+                  "parameters": {
+                    "count": 3,
+                    "spread_deg": 18,
+                    "aim_mode": "snapshot"
+                  },
+                  "speed_role": "baseline"
+                }
+              ]
+            },
+            {
+              "id": "SB-BC11-A2",
+              "action": "NEEDLE ORBIT / ANSWER",
+              "count": 10,
+              "interval": 0.34,
+              "cue": 0.96,
+              "rest": 1.12,
+              "layers": [
+                {
+                  "id": "red_orbit",
+                  "pattern_id": "SB-P003",
+                  "body_id": "SB-B001",
+                  "muzzle": 0,
+                  "every": 6,
+                  "offset": 1,
+                  "parameters": {
+                    "count": 16,
+                    "direction_deg": 7,
+                    "aim_mode": "fixed"
+                  },
+                  "speed_role": "slow"
+                },
+                {
+                  "id": "needle_fan",
+                  "pattern_id": "SB-P002",
+                  "body_id": "SB-B005",
+                  "muzzle": 0,
+                  "every": 2,
+                  "offset": 0,
+                  "parameters": {
+                    "count": 13,
+                    "spread_deg": 106,
+                    "direction_deg": 7,
+                    "aim_mode": "fixed"
+                  },
+                  "speed_role": "baseline"
+                },
+                {
+                  "id": "rose_echo",
+                  "pattern_id": "SB-P003",
+                  "body_id": "SB-B004",
+                  "muzzle": 0,
+                  "every": 6,
+                  "offset": 4,
+                  "parameters": {
+                    "count": 12,
+                    "direction_deg": 17,
+                    "aim_mode": "fixed"
+                  },
+                  "speed_role": "slow"
+                },
+                {
+                  "id": "snapshot_counterpoint",
+                  "pattern_id": "SB-P001",
+                  "body_id": "SB-B003",
+                  "muzzle": 0,
+                  "every": 5,
+                  "offset": 2,
+                  "parameters": {
+                    "aim_mode": "snapshot"
+                  },
+                  "speed_role": "baseline"
+                },
+                {
+                  "id": "hp_theme_answer",
+                  "pattern_id": "SB-P003",
+                  "body_id": "SB-B001",
+                  "muzzle": 0,
+                  "every": 5,
+                  "offset": 3,
+                  "parameters": {
+                    "count": 7,
+                    "direction_deg": 17.0,
+                    "aim_mode": "fixed"
+                  },
+                  "minimum_tier": 1,
+                  "speed_role": "slow"
+                },
+                {
+                  "id": "hp_snapshot_return",
+                  "minimum_tier": 2,
+                  "pattern_id": "SB-P002",
+                  "body_id": "SB-B003",
+                  "muzzle": 1,
+                  "every": 7,
+                  "offset": 4,
+                  "parameters": {
+                    "count": 3,
+                    "spread_deg": 18,
+                    "aim_mode": "snapshot"
+                  },
+                  "speed_role": "baseline"
+                }
+              ]
+            },
+            {
+              "id": "SB-BC11-A3",
+              "action": "NEEDLE ORBIT / RETURN",
+              "count": 10,
+              "interval": 0.36,
+              "cue": 0.96,
+              "rest": 1.12,
+              "layers": [
+                {
+                  "id": "red_orbit",
+                  "pattern_id": "SB-P003",
+                  "body_id": "SB-B001",
+                  "muzzle": 0,
+                  "every": 6,
+                  "offset": 2,
+                  "parameters": {
+                    "count": 16,
+                    "direction_deg": -7,
+                    "aim_mode": "fixed"
+                  },
+                  "speed_role": "slow"
+                },
+                {
+                  "id": "needle_fan",
+                  "pattern_id": "SB-P002",
+                  "body_id": "SB-B005",
+                  "muzzle": 0,
+                  "every": 2,
+                  "offset": 1,
+                  "parameters": {
+                    "count": 13,
+                    "spread_deg": 106,
+                    "direction_deg": -7,
+                    "aim_mode": "fixed"
+                  },
+                  "speed_role": "baseline"
+                },
+                {
+                  "id": "rose_echo",
+                  "pattern_id": "SB-P003",
+                  "body_id": "SB-B004",
+                  "muzzle": 0,
+                  "every": 6,
+                  "offset": 5,
+                  "parameters": {
+                    "count": 12,
+                    "direction_deg": 3,
+                    "aim_mode": "fixed"
+                  },
+                  "speed_role": "slow"
+                },
+                {
+                  "id": "snapshot_counterpoint",
+                  "pattern_id": "SB-P001",
+                  "body_id": "SB-B003",
+                  "muzzle": 0,
+                  "every": 5,
+                  "offset": 2,
+                  "parameters": {
+                    "aim_mode": "snapshot"
+                  },
+                  "speed_role": "baseline"
+                },
+                {
+                  "id": "hp_theme_answer",
+                  "pattern_id": "SB-P003",
+                  "body_id": "SB-B001",
+                  "muzzle": 0,
+                  "every": 5,
+                  "offset": 3,
+                  "parameters": {
+                    "count": 7,
+                    "direction_deg": 17.0,
+                    "aim_mode": "fixed"
+                  },
+                  "minimum_tier": 1,
+                  "speed_role": "slow"
+                },
+                {
+                  "id": "hp_snapshot_return",
+                  "minimum_tier": 2,
+                  "pattern_id": "SB-P002",
+                  "body_id": "SB-B003",
+                  "muzzle": 1,
+                  "every": 7,
+                  "offset": 4,
+                  "parameters": {
+                    "count": 3,
+                    "spread_deg": 18,
+                    "aim_mode": "snapshot"
+                  },
+                  "speed_role": "baseline"
+                }
+              ],
+              "weapon": {
+                "weapon_id": "SB-W001",
+                "warning": 1.8,
+                "width": 0.48,
+                "duration": 0.75,
+                "recovery": 0.55,
+                "drain": "all_bullets_clear",
+                "array_span": 10.2,
+                "layout": "alternating_lattice",
+                "safe_gap_minimum": 1.2,
+                "count_by_tier": [
+                  1,
+                  2,
+                  3
+                ]
+              }
+            }
+          ],
+          "hp_tiers": [
+            "opening",
+            "pressing",
+            "critical"
+          ]
+        },
+        {
+          "id": "SB-BC12",
+          "phase_index": 1,
+          "name": "反向双螺旋 / COUNTER ROTATION",
+          "identity": "复用 SB-C001 反向双螺旋：左右真实炮口的三臂红弹与品红弹反向旋转，右源延后四拍；少量首次锁定菱弹作句尾。",
+          "phrases": [
+            {
+              "id": "SB-BC12-A1",
+              "action": "COUNTER ROTATION / OPEN",
+              "count": 21,
+              "interval": 0.16,
+              "cue": 0.99,
+              "rest": 1.12,
+              "layers": [
+                {
+                  "id": "red_clockwise",
+                  "pattern_id": "SB-P004",
+                  "body_id": "SB-B001",
+                  "muzzle": -1,
+                  "every": 1,
+                  "offset": 0,
+                  "parameters": {
+                    "count": 3,
+                    "rotation_deg": 11,
+                    "direction_deg": 0,
+                    "aim_mode": "fixed"
+                  },
+                  "speed_role": "slow"
+                },
+                {
+                  "id": "magenta_counter",
+                  "pattern_id": "SB-P004",
+                  "body_id": "SB-B002",
+                  "muzzle": 1,
+                  "every": 1,
+                  "offset": 4,
+                  "parameters": {
+                    "count": 3,
+                    "rotation_deg": -11,
+                    "direction_deg": 0,
+                    "aim_mode": "fixed"
+                  },
+                  "speed_role": "baseline"
+                },
+                {
+                  "id": "diamond_lock",
+                  "pattern_id": "SB-P001",
+                  "body_id": "SB-B003",
+                  "muzzle": 0,
+                  "every": 8,
+                  "offset": 7,
+                  "parameters": {
+                    "direction_deg": 0,
+                    "aim_mode": "locked_first"
+                  },
+                  "speed_role": "baseline"
+                },
+                {
+                  "id": "snapshot_counterpoint",
+                  "pattern_id": "SB-P001",
+                  "body_id": "SB-B003",
+                  "muzzle": 0,
+                  "every": 5,
+                  "offset": 2,
+                  "parameters": {
+                    "aim_mode": "snapshot"
+                  },
+                  "speed_role": "baseline"
+                },
+                {
+                  "id": "hp_theme_answer",
+                  "pattern_id": "SB-P004",
+                  "body_id": "SB-B001",
+                  "muzzle": 1,
+                  "every": 6,
+                  "offset": 3,
+                  "parameters": {
+                    "count": 3,
+                    "rotation_deg": 11,
+                    "direction_deg": 17.0,
+                    "aim_mode": "fixed"
+                  },
+                  "minimum_tier": 1,
+                  "speed_role": "slow"
+                },
+                {
+                  "id": "hp_snapshot_return",
+                  "minimum_tier": 2,
+                  "pattern_id": "SB-P002",
+                  "body_id": "SB-B003",
+                  "muzzle": 1,
+                  "every": 7,
+                  "offset": 4,
+                  "parameters": {
+                    "count": 3,
+                    "spread_deg": 18,
+                    "aim_mode": "snapshot"
+                  },
+                  "speed_role": "baseline"
+                }
+              ],
+              "weapon": {
+                "weapon_id": "SB-W001",
+                "warning": 1.8,
+                "width": 0.48,
+                "duration": 1.0,
+                "recovery": 0.55,
+                "drain": "all_bullets_clear",
+                "array_span": 10.2,
+                "layout": "alternating_lattice",
+                "safe_gap_minimum": 1.2,
+                "count_by_tier": [
+                  1,
+                  2,
+                  3
+                ]
+              }
+            },
+            {
+              "id": "SB-BC12-A2",
+              "action": "COUNTER ROTATION / ANSWER",
+              "count": 21,
+              "interval": 0.16,
+              "cue": 0.99,
+              "rest": 1.12,
+              "layers": [
+                {
+                  "id": "red_clockwise",
+                  "pattern_id": "SB-P004",
+                  "body_id": "SB-B001",
+                  "muzzle": -1,
+                  "every": 1,
+                  "offset": 0,
+                  "parameters": {
+                    "count": 3,
+                    "rotation_deg": -11,
+                    "direction_deg": 7,
+                    "aim_mode": "fixed"
+                  },
+                  "speed_role": "slow"
+                },
+                {
+                  "id": "magenta_counter",
+                  "pattern_id": "SB-P004",
+                  "body_id": "SB-B002",
+                  "muzzle": 1,
+                  "every": 1,
+                  "offset": 4,
+                  "parameters": {
+                    "count": 3,
+                    "rotation_deg": 11,
+                    "direction_deg": 7,
+                    "aim_mode": "fixed"
+                  },
+                  "speed_role": "baseline"
+                },
+                {
+                  "id": "diamond_lock",
+                  "pattern_id": "SB-P001",
+                  "body_id": "SB-B003",
+                  "muzzle": 0,
+                  "every": 8,
+                  "offset": 7,
+                  "parameters": {
+                    "direction_deg": 0,
+                    "aim_mode": "locked_first"
+                  },
+                  "speed_role": "baseline"
+                },
+                {
+                  "id": "snapshot_counterpoint",
+                  "pattern_id": "SB-P001",
+                  "body_id": "SB-B003",
+                  "muzzle": 0,
+                  "every": 5,
+                  "offset": 2,
+                  "parameters": {
+                    "aim_mode": "snapshot"
+                  },
+                  "speed_role": "baseline"
+                },
+                {
+                  "id": "hp_theme_answer",
+                  "pattern_id": "SB-P004",
+                  "body_id": "SB-B001",
+                  "muzzle": 1,
+                  "every": 6,
+                  "offset": 3,
+                  "parameters": {
+                    "count": 3,
+                    "rotation_deg": 11,
+                    "direction_deg": 17.0,
+                    "aim_mode": "fixed"
+                  },
+                  "minimum_tier": 1,
+                  "speed_role": "slow"
+                },
+                {
+                  "id": "hp_snapshot_return",
+                  "minimum_tier": 2,
+                  "pattern_id": "SB-P002",
+                  "body_id": "SB-B003",
+                  "muzzle": 1,
+                  "every": 7,
+                  "offset": 4,
+                  "parameters": {
+                    "count": 3,
+                    "spread_deg": 18,
+                    "aim_mode": "snapshot"
+                  },
+                  "speed_role": "baseline"
+                }
+              ]
+            },
+            {
+              "id": "SB-BC12-A3",
+              "action": "COUNTER ROTATION / RETURN",
+              "count": 21,
+              "interval": 0.18,
+              "cue": 0.99,
+              "rest": 1.12,
+              "layers": [
+                {
+                  "id": "red_clockwise",
+                  "pattern_id": "SB-P004",
+                  "body_id": "SB-B001",
+                  "muzzle": -1,
+                  "every": 1,
+                  "offset": 0,
+                  "parameters": {
+                    "count": 3,
+                    "rotation_deg": 11,
+                    "direction_deg": -7,
+                    "aim_mode": "fixed"
+                  },
+                  "speed_role": "slow"
+                },
+                {
+                  "id": "magenta_counter",
+                  "pattern_id": "SB-P004",
+                  "body_id": "SB-B002",
+                  "muzzle": 1,
+                  "every": 1,
+                  "offset": 4,
+                  "parameters": {
+                    "count": 3,
+                    "rotation_deg": -11,
+                    "direction_deg": -7,
+                    "aim_mode": "fixed"
+                  },
+                  "speed_role": "baseline"
+                },
+                {
+                  "id": "diamond_lock",
+                  "pattern_id": "SB-P001",
+                  "body_id": "SB-B003",
+                  "muzzle": 0,
+                  "every": 8,
+                  "offset": 7,
+                  "parameters": {
+                    "direction_deg": 0,
+                    "aim_mode": "locked_first"
+                  },
+                  "speed_role": "baseline"
+                },
+                {
+                  "id": "snapshot_counterpoint",
+                  "pattern_id": "SB-P001",
+                  "body_id": "SB-B003",
+                  "muzzle": 0,
+                  "every": 5,
+                  "offset": 2,
+                  "parameters": {
+                    "aim_mode": "snapshot"
+                  },
+                  "speed_role": "baseline"
+                },
+                {
+                  "id": "hp_theme_answer",
+                  "pattern_id": "SB-P004",
+                  "body_id": "SB-B001",
+                  "muzzle": 1,
+                  "every": 6,
+                  "offset": 3,
+                  "parameters": {
+                    "count": 3,
+                    "rotation_deg": 11,
+                    "direction_deg": 17.0,
+                    "aim_mode": "fixed"
+                  },
+                  "minimum_tier": 1,
+                  "speed_role": "slow"
+                },
+                {
+                  "id": "hp_snapshot_return",
+                  "minimum_tier": 2,
+                  "pattern_id": "SB-P002",
+                  "body_id": "SB-B003",
+                  "muzzle": 1,
+                  "every": 7,
+                  "offset": 4,
+                  "parameters": {
+                    "count": 3,
+                    "spread_deg": 18,
+                    "aim_mode": "snapshot"
+                  },
+                  "speed_role": "baseline"
+                }
+              ],
+              "weapon": {
+                "weapon_id": "SB-W001",
+                "warning": 1.8,
+                "width": 0.48,
+                "duration": 1.0,
+                "recovery": 0.55,
+                "drain": "all_bullets_clear",
+                "array_span": 10.2,
+                "layout": "alternating_lattice",
+                "safe_gap_minimum": 1.2,
+                "count_by_tier": [
+                  1,
+                  2,
+                  3
+                ]
+              }
+            }
+          ],
+          "hp_tiers": [
+            "opening",
+            "pressing",
+            "critical"
+          ]
+        },
+        {
+          "id": "SB-BC13",
+          "phase_index": 2,
+          "name": "重珠箭雨 / HEAVY ACCENTS",
+          "identity": "减速重珠完整圆环、逐渐加速的箭形扇面与快速针扇分层交错。",
+          "phrases": [
+            {
+              "id": "SB-BC13-A1",
+              "action": "HEAVY ACCENTS / OPEN",
+              "count": 12,
+              "interval": 0.31,
+              "cue": 1.02,
+              "rest": 1.08,
+              "layers": [
+                {
+                  "id": "heavy_orbit",
+                  "pattern_id": "SB-P003",
+                  "body_id": "SB-B006",
+                  "muzzle": 0,
+                  "every": 4,
+                  "offset": 0,
+                  "parameters": {
+                    "count": 18,
+                    "direction_deg": 0,
+                    "aim_mode": "fixed"
+                  },
+                  "speed_role": "slow"
+                },
+                {
+                  "id": "arrow_crown",
+                  "pattern_id": "SB-P002",
+                  "body_id": "SB-B009",
+                  "muzzle": 0,
+                  "every": 2,
+                  "offset": 1,
+                  "parameters": {
+                    "count": 15,
+                    "spread_deg": 112,
+                    "direction_deg": 0,
+                    "aim_mode": "fixed"
+                  },
+                  "speed_role": "slow"
+                },
+                {
+                  "id": "needle_accent",
+                  "pattern_id": "SB-P002",
+                  "body_id": "SB-B005",
+                  "muzzle": 0,
+                  "every": 2,
+                  "offset": 0,
+                  "parameters": {
+                    "count": 11,
+                    "spread_deg": 86,
+                    "direction_deg": 6,
+                    "aim_mode": "fixed"
+                  },
+                  "speed_role": "baseline"
+                },
+                {
+                  "id": "diamond_coda",
+                  "pattern_id": "SB-P001",
+                  "body_id": "SB-B003",
+                  "muzzle": 0,
+                  "every": 4,
+                  "offset": 3,
+                  "parameters": {
+                    "direction_deg": 0,
+                    "aim_mode": "locked_first"
+                  },
+                  "speed_role": "baseline"
+                },
+                {
+                  "id": "snapshot_counterpoint",
+                  "pattern_id": "SB-P001",
+                  "body_id": "SB-B003",
+                  "muzzle": 0,
+                  "every": 5,
+                  "offset": 2,
+                  "parameters": {
+                    "aim_mode": "snapshot"
+                  },
+                  "speed_role": "baseline"
+                },
+                {
+                  "id": "hp_theme_answer",
+                  "pattern_id": "SB-P003",
+                  "body_id": "SB-B006",
+                  "muzzle": 0,
+                  "every": 5,
+                  "offset": 3,
+                  "parameters": {
+                    "count": 7,
+                    "direction_deg": 17.0,
+                    "aim_mode": "fixed"
+                  },
+                  "minimum_tier": 1,
+                  "speed_role": "slow"
+                },
+                {
+                  "id": "hp_snapshot_return",
+                  "minimum_tier": 2,
+                  "pattern_id": "SB-P002",
+                  "body_id": "SB-B003",
+                  "muzzle": 1,
+                  "every": 7,
+                  "offset": 4,
+                  "parameters": {
+                    "count": 3,
+                    "spread_deg": 18,
+                    "aim_mode": "snapshot"
+                  },
+                  "speed_role": "baseline"
+                }
+              ]
+            },
+            {
+              "id": "SB-BC13-A2",
+              "action": "HEAVY ACCENTS / ANSWER",
+              "count": 12,
+              "interval": 0.31,
+              "cue": 1.02,
+              "rest": 1.08,
+              "layers": [
+                {
+                  "id": "heavy_orbit",
+                  "pattern_id": "SB-P003",
+                  "body_id": "SB-B006",
+                  "muzzle": 0,
+                  "every": 4,
+                  "offset": 1,
+                  "parameters": {
+                    "count": 18,
+                    "direction_deg": 7,
+                    "aim_mode": "fixed"
+                  },
+                  "speed_role": "slow"
+                },
+                {
+                  "id": "arrow_crown",
+                  "pattern_id": "SB-P002",
+                  "body_id": "SB-B009",
+                  "muzzle": 0,
+                  "every": 2,
+                  "offset": 0,
+                  "parameters": {
+                    "count": 15,
+                    "spread_deg": 112,
+                    "direction_deg": 7,
+                    "aim_mode": "fixed"
+                  },
+                  "speed_role": "slow"
+                },
+                {
+                  "id": "needle_accent",
+                  "pattern_id": "SB-P002",
+                  "body_id": "SB-B005",
+                  "muzzle": 0,
+                  "every": 2,
+                  "offset": 1,
+                  "parameters": {
+                    "count": 11,
+                    "spread_deg": 86,
+                    "direction_deg": 13,
+                    "aim_mode": "fixed"
+                  },
+                  "speed_role": "baseline"
+                },
+                {
+                  "id": "diamond_coda",
+                  "pattern_id": "SB-P001",
+                  "body_id": "SB-B003",
+                  "muzzle": 0,
+                  "every": 4,
+                  "offset": 0,
+                  "parameters": {
+                    "direction_deg": 0,
+                    "aim_mode": "locked_first"
+                  },
+                  "speed_role": "baseline"
+                },
+                {
+                  "id": "snapshot_counterpoint",
+                  "pattern_id": "SB-P001",
+                  "body_id": "SB-B003",
+                  "muzzle": 0,
+                  "every": 5,
+                  "offset": 2,
+                  "parameters": {
+                    "aim_mode": "snapshot"
+                  },
+                  "speed_role": "baseline"
+                },
+                {
+                  "id": "hp_theme_answer",
+                  "pattern_id": "SB-P003",
+                  "body_id": "SB-B006",
+                  "muzzle": 0,
+                  "every": 5,
+                  "offset": 3,
+                  "parameters": {
+                    "count": 7,
+                    "direction_deg": 17.0,
+                    "aim_mode": "fixed"
+                  },
+                  "minimum_tier": 1,
+                  "speed_role": "slow"
+                },
+                {
+                  "id": "hp_snapshot_return",
+                  "minimum_tier": 2,
+                  "pattern_id": "SB-P002",
+                  "body_id": "SB-B003",
+                  "muzzle": 1,
+                  "every": 7,
+                  "offset": 4,
+                  "parameters": {
+                    "count": 3,
+                    "spread_deg": 18,
+                    "aim_mode": "snapshot"
+                  },
+                  "speed_role": "baseline"
+                }
+              ]
+            },
+            {
+              "id": "SB-BC13-A3",
+              "action": "HEAVY ACCENTS / RETURN",
+              "count": 12,
+              "interval": 0.33,
+              "cue": 1.02,
+              "rest": 1.08,
+              "layers": [
+                {
+                  "id": "heavy_orbit",
+                  "pattern_id": "SB-P003",
+                  "body_id": "SB-B006",
+                  "muzzle": 0,
+                  "every": 4,
+                  "offset": 2,
+                  "parameters": {
+                    "count": 18,
+                    "direction_deg": -7,
+                    "aim_mode": "fixed"
+                  },
+                  "speed_role": "slow"
+                },
+                {
+                  "id": "arrow_crown",
+                  "pattern_id": "SB-P002",
+                  "body_id": "SB-B009",
+                  "muzzle": 0,
+                  "every": 2,
+                  "offset": 1,
+                  "parameters": {
+                    "count": 15,
+                    "spread_deg": 112,
+                    "direction_deg": -7,
+                    "aim_mode": "fixed"
+                  },
+                  "speed_role": "slow"
+                },
+                {
+                  "id": "needle_accent",
+                  "pattern_id": "SB-P002",
+                  "body_id": "SB-B005",
+                  "muzzle": 0,
+                  "every": 2,
+                  "offset": 0,
+                  "parameters": {
+                    "count": 11,
+                    "spread_deg": 86,
+                    "direction_deg": -1,
+                    "aim_mode": "fixed"
+                  },
+                  "speed_role": "baseline"
+                },
+                {
+                  "id": "diamond_coda",
+                  "pattern_id": "SB-P001",
+                  "body_id": "SB-B003",
+                  "muzzle": 0,
+                  "every": 4,
+                  "offset": 1,
+                  "parameters": {
+                    "direction_deg": 0,
+                    "aim_mode": "locked_first"
+                  },
+                  "speed_role": "baseline"
+                },
+                {
+                  "id": "snapshot_counterpoint",
+                  "pattern_id": "SB-P001",
+                  "body_id": "SB-B003",
+                  "muzzle": 0,
+                  "every": 5,
+                  "offset": 2,
+                  "parameters": {
+                    "aim_mode": "snapshot"
+                  },
+                  "speed_role": "baseline"
+                },
+                {
+                  "id": "hp_theme_answer",
+                  "pattern_id": "SB-P003",
+                  "body_id": "SB-B006",
+                  "muzzle": 0,
+                  "every": 5,
+                  "offset": 3,
+                  "parameters": {
+                    "count": 7,
+                    "direction_deg": 17.0,
+                    "aim_mode": "fixed"
+                  },
+                  "minimum_tier": 1,
+                  "speed_role": "slow"
+                },
+                {
+                  "id": "hp_snapshot_return",
+                  "minimum_tier": 2,
+                  "pattern_id": "SB-P002",
+                  "body_id": "SB-B003",
+                  "muzzle": 1,
+                  "every": 7,
+                  "offset": 4,
+                  "parameters": {
+                    "count": 3,
+                    "spread_deg": 18,
+                    "aim_mode": "snapshot"
+                  },
+                  "speed_role": "baseline"
+                }
+              ],
+              "weapon": {
+                "weapon_id": "SB-W001",
+                "warning": 1.8,
+                "width": 0.48,
+                "duration": 1.25,
+                "recovery": 0.55,
+                "drain": "all_bullets_clear",
+                "array_span": 10.2,
+                "layout": "alternating_lattice",
+                "safe_gap_minimum": 1.2,
+                "count_by_tier": [
+                  2,
+                  3,
+                  4
+                ]
+              }
+            }
+          ],
+          "hp_tiers": [
+            "opening",
+            "pressing",
+            "critical"
+          ]
+        }
+      ]
+    }
+  ],
+  "hp_tiers": [
+    {
+      "id": "opening",
+      "remaining_above": 0.66,
+      "interval_ratio": 1.0,
+      "extra_pulses": 0,
+      "speed_headroom": 0.0
+    },
+    {
+      "id": "pressing",
+      "remaining_above": 0.33,
+      "interval_ratio": 0.93,
+      "extra_pulses": 1,
+      "speed_headroom": 0.04
+    },
+    {
+      "id": "critical",
+      "remaining_above": 0.0,
+      "interval_ratio": 0.86,
+      "extra_pulses": 2,
+      "speed_headroom": 0.08
+    }
+  ]
+}

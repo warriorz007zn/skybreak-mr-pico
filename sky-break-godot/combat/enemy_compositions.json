@@ -1,0 +1,191 @@
+{
+  "compositions": [
+    {
+      "id": "SB-EC001",
+      "patterns": [
+        0,
+        100
+      ],
+      "name_zh": "快照菱弹",
+      "role": "aimed_packet",
+      "aim": "snapshot_each_volley",
+      "target": "player",
+      "layers": [
+        {
+          "id": "aim",
+          "pattern_id": "SB-P001",
+          "body_id": "SB-B003",
+          "options": {
+            "aim_mode": "snapshot"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SB-EC002",
+      "patterns": [
+        101
+      ],
+      "name_zh": "双拍菱弹",
+      "role": "staggered_doublet",
+      "aim": "snapshot_each_volley",
+      "target": "player",
+      "layers": [
+        {
+          "id": "aim",
+          "pattern_id": "SB-P001",
+          "body_id": "SB-B003",
+          "options": {
+            "aim_mode": "snapshot"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SB-EC003",
+      "patterns": [
+        102
+      ],
+      "name_zh": "错向扇射",
+      "role": "alternating_fan",
+      "aim": "fixed_world",
+      "target": "player",
+      "layers": [
+        {
+          "id": "fan",
+          "pattern_id": "SB-P002",
+          "body_id": "SB-B001",
+          "options": {
+            "count": 3,
+            "spread_deg": 42.0,
+            "aim_mode": "fixed"
+          },
+          "direction_steps_deg": [
+            -9.0,
+            9.0
+          ]
+        },
+        {
+          "id": "needle",
+          "pattern_id": "SB-P001",
+          "body_id": "SB-B005",
+          "options": {
+            "direction_deg": 0.0,
+            "aim_mode": "fixed"
+          }
+        },
+        {
+          "id": "aimed_counterpoint",
+          "pattern_id": "SB-P001",
+          "body_id": "SB-B003",
+          "every": 3,
+          "offset": 0,
+          "options": {
+            "aim_mode": "snapshot"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SB-EC007",
+      "patterns": [
+        10
+      ],
+      "name_zh": "减速开口扇",
+      "role": "gap",
+      "aim": "warning_snapshot_safe_sector",
+      "target": "player",
+      "layers": [
+        {
+          "id": "opening",
+          "pattern_id": "SB-P002",
+          "body_id": "SB-B006",
+          "options": {
+            "count": 9,
+            "spread_deg": 264.0,
+            "direction_deg": 180.0,
+            "aim_mode": "locked_first"
+          }
+        },
+        {
+          "id": "aimed_counterpoint",
+          "pattern_id": "SB-P001",
+          "body_id": "SB-B003",
+          "every": 3,
+          "offset": 0,
+          "options": {
+            "aim_mode": "snapshot"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SB-EC013",
+      "patterns": [
+        106
+      ],
+      "name_zh": "蝰蛇点刺与火箭追拍",
+      "role": "viper_aimed_salvo",
+      "aim": "snapshot_each_volley",
+      "target": "player",
+      "layers": [
+        {
+          "id": "aimed_needle_burst",
+          "pattern_id": "SB-P002",
+          "body_id": "SB-B005",
+          "options": {
+            "count": 3,
+            "spread_deg": 12.0,
+            "aim_mode": "snapshot"
+          }
+        },
+        {
+          "id": "alternating_rocket_salvo",
+          "pattern_id": "SB-P002",
+          "body_id": "SB-B009",
+          "every": 2,
+          "offset": 1,
+          "options": {
+            "count": 3,
+            "spread_deg": 42.0,
+            "aim_mode": "snapshot"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SB-EC014",
+      "patterns": [
+        107
+      ],
+      "name_zh": "短吻鳄对转旋臂",
+      "role": "alligator_counterrotor",
+      "aim": "fixed_counterrotation",
+      "target": "player",
+      "layers": [
+        {
+          "id": "clockwise_crystal_rotor",
+          "pattern_id": "SB-P004",
+          "body_id": "SB-B008",
+          "options": {
+            "count": 3,
+            "direction_deg": -30.0,
+            "rotation_deg": 22.0,
+            "aim_mode": "fixed"
+          }
+        },
+        {
+          "id": "counterclockwise_slug_rotor",
+          "pattern_id": "SB-P004",
+          "body_id": "SB-B007",
+          "options": {
+            "count": 3,
+            "direction_deg": 30.0,
+            "rotation_deg": -22.0,
+            "aim_mode": "fixed"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+# Godot import cache, installed plugins and generated Android templates
+.godot/
+/sky-break-godot/android/
+/sky-break-godot/addons/
+export_credentials.cfg
+local.properties
+.gradle/
+*.apk
+*.aab
+*.idsig
+*.zip
+*.keystore
+*.jks
+*.pem
+*.p12
+*.pfx
+*.key
+.env
+.env.*
+__pycache__/
+*.pyc
+.DS_Store
