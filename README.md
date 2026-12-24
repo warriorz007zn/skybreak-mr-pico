@@ -1,5 +1,9 @@
 # 破空 MR · 破晓海岸
 
+## [⬇️ 下载《破空 MR》参赛版 APK](https://github.com/warriorz007zn/skybreak-mr-pico/releases/download/v0.3.2/SkyBreak-MR-0.3.2-arm64.apk)
+
+PICO Space Pro · Android ARM64 · v0.3.2 · [安装说明](#安装到-pico-space-pro) · [试玩指南](#试玩)
+
 在 PICO Space Pro 上坐姿游玩的立体纵版射击游戏。战场竖立在正前方约 1.2 米处，双眼从不同角度观察海岸、编队和弹幕。驾驶 F-16 穿过港区，击破 TU-160「白天鹅」的掠空、裂翼和机甲三种形态。
 
 本参赛版包含完整第一关，从机库出击到结算和模型展示。
